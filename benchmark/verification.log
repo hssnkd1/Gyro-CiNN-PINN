@@ -1,0 +1,6 @@
+symmetric_free: gradient, derivatives, exact IC, independent reference checks PASSED (max reference difference 5.069e-12)
+asymmetric_free: gradient, derivatives, exact IC, independent reference checks PASSED (max reference difference 6.950e-12)
+asymmetric_forced: gradient, derivatives, exact IC, independent reference checks PASSED (max reference difference 2.075e-11)
+runs.csv: 30 saved runs and metric checks PASSED
+deep_runs.csv: 15 saved runs and metric checks PASSED
+window_runs.csv: 30 saved runs and metric checks PASSED

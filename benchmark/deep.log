@@ -1,0 +1,15 @@
+symmetric_free       deep-tanh seed=11 L2=30.1242% residual=0.02847 total=1.71s
+symmetric_free       deep-tanh seed=22 L2=22.2734% residual=0.01788 total=1.49s
+symmetric_free       deep-tanh seed=33 L2=26.5482% residual=0.0269 total=1.51s
+symmetric_free       deep-tanh seed=44 L2=29.0770% residual=0.02127 total=1.47s
+symmetric_free       deep-tanh seed=55 L2=17.0510% residual=0.01542 total=1.53s
+asymmetric_free      deep-tanh seed=11 L2=50.6728% residual=0.04125 total=1.75s
+asymmetric_free      deep-tanh seed=22 L2=69.1144% residual=0.05054 total=1.72s
+asymmetric_free      deep-tanh seed=33 L2=62.5399% residual=0.0578 total=1.67s
+asymmetric_free      deep-tanh seed=44 L2=48.4156% residual=0.08186 total=1.53s
+asymmetric_free      deep-tanh seed=55 L2=75.7242% residual=0.0613 total=1.53s
+asymmetric_forced    deep-tanh seed=11 L2=51.5829% residual=0.02315 total=1.62s
+asymmetric_forced    deep-tanh seed=22 L2=15.8000% residual=0.01285 total=1.59s
+asymmetric_forced    deep-tanh seed=33 L2=59.6722% residual=0.02725 total=1.67s
+asymmetric_forced    deep-tanh seed=44 L2=25.9960% residual=0.01287 total=1.61s
+asymmetric_forced    deep-tanh seed=55 L2=18.1615% residual=0.0114 total=1.61s
